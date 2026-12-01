@@ -3,162 +3,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="The student portfolio of Tanaka Dengende, a Software Engineering student at Africa University.">
+    <meta name="theme-color" content="#17121b">
     <title>Tanaka Dengende | Software Engineering Student</title>
-
-    <meta
-        name="description"
-        content="Personal profile and mini-portfolio of Tanaka Dengende, a second-year Software Engineering student at Africa University."
-    >
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <header>
-        <h1>Tanaka Dengende</h1>
-        <p>Software Engineering Student | Aspiring Full-Stack Developer</p>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Tanaka Dengende home">
+                <span class="brand-mark" aria-hidden="true">TD</span>
+                <span>Tanaka Dengende</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a class="nav-cta" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <main>
-
-        <section id="about">
-            <h2>About Me</h2>
-
-            <p>
-                I am Tanaka Dengende, a second-year Software Engineering student
-                at Africa University. I am interested in software development,
-                full-stack development, and building practical digital solutions.
-            </p>
-
-            <p>
-                I am currently developing my skills in programming, databases,
-                web technologies, and version control while working on academic
-                and personal projects.
-            </p>
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">AFRICA UNIVERSITY · SOFTWARE ENGINEERING</p>
+                    <h1 id="hero-title">Hello, I'm <span>Tanaka.</span></h1>
+                    <p class="hero-role">Software Engineering Student | Aspiring Full-Stack Developer</p>
+                    <p class="hero-intro">
+                        Building, learning and creating. I am developing my software
+                        engineering skills through coursework and practical projects,
+                        with an interest in useful, thoughtful digital solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">Explore my work</a>
+                        <a class="button button-outline" href="#contact">Get in touch</a>
+                    </div>
+                </div>
+                <figure class="profile-frame">
+                    <img
+                        src="assets/tanaka-profile.jpg"
+                        alt="Portrait of Tanaka Dengende"
+                        width="420"
+                        height="520"
+                    >
+                    <figcaption>Tanaka Dengende</figcaption>
+                </figure>
+            </div>
+            <span class="hero-watermark" aria-hidden="true">TD.</span>
         </section>
 
-        <section id="skills">
-            <h2>Skills</h2>
+        <div class="container content">
+            <section class="section" id="about" aria-labelledby="about-title">
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2 id="about-title">About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="prose">
+                        <p>
+                            I am Tanaka Dengende, a Software Engineering student at
+                            Africa University. I am interested in software development,
+                            particularly full-stack development and the process of
+                            turning ideas into useful digital experiences.
+                        </p>
+                        <p>
+                            I am developing my knowledge through coursework and practical
+                            projects in programming, databases, web technologies and
+                            version control. I enjoy learning by creating, strengthening
+                            my problem-solving skills and exploring how technology can
+                            address everyday challenges.
+                        </p>
+                    </div>
+                    <aside class="focus-card" aria-labelledby="focus-title">
+                        <p class="eyebrow">CURRENT FOCUS</p>
+                        <h3 id="focus-title">Learning by building.</h3>
+                        <p>Growing my practical skills in web development and software engineering.</p>
+                    </aside>
+                </div>
+            </section>
 
-            <article>
-                <h3>Programming and Development</h3>
-                <p>
-                    Python, HTML5, CSS, Flask, PostgreSQL and Git.
+            <section class="section" id="skills" aria-labelledby="skills-title">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I'M DEVELOPING</p>
+                    <h2 id="skills-title">Skills &amp; Interests</h2>
+                </div>
+                <div class="card-grid">
+                    <article class="info-card">
+                        <span class="card-index" aria-hidden="true">01</span>
+                        <h3>Technical Skills</h3>
+                        <p>Python, HTML5, CSS, Flask, PostgreSQL and Git.</p>
+                        <p class="small-note">Keep this list limited to technologies you have actually used.</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="card-index" aria-hidden="true">02</span>
+                        <h3>Areas of Interest</h3>
+                        <p>Full-stack development, databases, software engineering and user-focused technology projects.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="projects" aria-labelledby="projects-title">
+                <div class="section-heading">
+                    <p class="eyebrow">WORK &amp; LEARNING</p>
+                    <h2 id="projects-title">Selected Projects</h2>
+                </div>
+                <div class="card-grid">
+                    <article class="project-card">
+                        <div class="card-topline"><span class="project-label">WEB DEVELOPMENT</span><span class="card-index">01</span></div>
+                        <h3>Greyliens Forum</h3>
+                        <p>
+                            A web-based discussion forum project developed with Flask
+                            and PostgreSQL, exploring user interaction and
+                            database-driven functionality.
+                        </p>
+                        <p class="tech-list">Python · Flask · PostgreSQL</p>
+                    </article>
+                    <article class="project-card">
+                        <div class="card-topline"><span class="project-label">PROJECT CONCEPT</span><span class="card-index">02</span></div>
+                        <h3>Smart Borehole Monitoring System</h3>
+                        <p>
+                            A proposed technology solution exploring how borehole
+                            performance could be monitored and potential faults identified.
+                        </p>
+                        <p class="tech-list">Systems thinking · Problem-solving</p>
+                    </article>
+                </div>
+                <p class="small-note project-disclaimer">
+                    Add repository or live-demo links only after confirming that the projects
+                    are published and the links work.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Areas of Interest</h3>
-                <p>
-                    Full-stack development, databases, software engineering
-                    and technology projects.
-                </p>
-            </article>
-        </section>
-
-        <section id="projects">
-            <h2>Projects</h2>
-
-            <article>
-                <h3>Greyliens Forum</h3>
-                <p>
-                    A web-based discussion forum project developed using Flask
-                    and PostgreSQL, focusing on user interaction and
-                    database-driven functionality.
-                </p>
-            </article>
-
-            <article>
-                <h3>Smart Borehole Monitoring System</h3>
-                <p>
-                    A proposed technology solution designed to help monitor
-                    borehole performance and identify possible faults.
-                </p>
-            </article>
-        </section>
-
-        <section id="contact">
-            <h2>Contact Me</h2>
-
-            <p>
-                If you would like to get in touch, please complete the form below.
-            </p>
-
-            <form action="#" method="post">
-
-                <div>
-                    <label for="name">Full Name:</label>
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        required
-                        minlength="2"
-                    >
+            <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2 id="contact-title">Contact Me</h2>
+                    <p class="section-lead">Use the form below to prepare a message.</p>
                 </div>
-
-                <div>
-                    <label for="email">Email Address:</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        required
-                    >
-                </div>
-
-                <div>
-                    <label for="phone">Phone Number:</label>
-                    <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        pattern="[0-9+\-\s]{7,15}"
-                        required
-                    >
-                </div>
-
-                <div>
-                    <label for="subject">Subject:</label>
-                    <input
-                        type="text"
-                        id="subject"
-                        name="subject"
-                        required
-                        minlength="3"
-                    >
-                </div>
-
-                <div>
-                    <label for="message">Message:</label>
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="6"
-                        minlength="10"
-                        required
-                    ></textarea>
-                </div>
-
-                <button type="submit">Send Message</button>
-
-            </form>
-        </section>
-
+                <form class="contact-form" action="mailto:dengendet@africau.edu" method="post" enctype="text/plain">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="name">Full name</label>
+                            <input id="name" name="name" type="text" autocomplete="name"
+                                   minlength="2" maxlength="80" required placeholder="Your full name">
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email address</label>
+                            <input id="email" name="email" type="email" autocomplete="email"
+                                   maxlength="120" required placeholder="you@example.com">
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone number <span>(optional)</span></label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel"
+                                   pattern="[0-9+() -]{7,20}"
+                                   title="Use 7 to 20 characters: digits, spaces, +, brackets or hyphens."
+                                   placeholder="+263 7X XXX XXXX">
+                        </div>
+                        <div class="form-field">
+                            <label for="subject">Subject</label>
+                            <input id="subject" name="subject" type="text"
+                                   minlength="3" maxlength="100" required placeholder="Message subject">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="message">Your message</label>
+                        <textarea id="message" name="message" rows="6" minlength="10"
+                                  maxlength="1000" required placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">→</span></button>
+                    <p class="form-help">
+                        This uses your device's configured email application; it is not a
+                        server-backed form and cannot guarantee delivery. You can also email
+                        <a href="mailto:dengendet@africau.edu">dengendet@africau.edu</a> directly.
+                    </p>
+                </form>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Tanaka Dengende. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Tanaka Dengende. All rights reserved.</p>
+            <a href="#top">Back to top ↑</a>
+        </div>
     </footer>
-
 </body>
 </html>
